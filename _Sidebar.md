@@ -17,5 +17,8 @@
 ### 🔁 CI/CD
 - [[CI-CD Pipeline|CI-CD Pipeline]]
 
+### 🔁 Terraform for AWS
+- [[Terraform codes for AWS|Terraform codes for AWS]]
+
 ### ✅ Summary
 - [[Key Takeaways|Key Takeaways]]
