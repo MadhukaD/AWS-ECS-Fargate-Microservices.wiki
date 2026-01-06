@@ -11,6 +11,7 @@
 
 ### 📦 Build & Deployment
 - [[Container Registry & Build|Container Registry & Build]]
+- [[Buildpsec file explanation|Buildpsec file explanation]]
 - [[ECS & Service Deployment|ECS & Service Deployment]]
 
 ### 🔁 CI/CD
