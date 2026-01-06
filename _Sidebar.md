@@ -1,30 +1,20 @@
 ### 📘 Overview
 - [[Home|Home]]
 
----
-
 ### 📁 Project Structure
 - [[Repository Structure|Repository Structure]]
-
----
 
 ### 🌐 Architecture
 - [[Networking Architecture|Networking Architecture]]
 - [[Security Design|Security Design (Least Privilege Model)]]
 - [[Load Balancing & Routing|Load Balancing & Routing]]
 
----
-
 ### 📦 Build & Deployment
 - [[Container Registry & Build|Container Registry & Build]]
 - [[ECS & Service Deployment|ECS & Service Deployment]]
 
----
-
 ### 🔁 CI/CD
 - [[CI-CD Pipeline|CI-CD Pipeline]]
-
----
 
 ### ✅ Summary
 - [[Key Takeaways|Key Takeaways]]
