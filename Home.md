@@ -1,20 +1,25 @@
 # AWS ECS Fargate Microservices – Architecture & Deployment Guide
 
-This project demonstrates how to design, containerize, and deploy **multiple microservices** on **AWS ECS Fargate** using **Terraform** and a **fully automated CI/CD pipeline**.
+This repository demonstrates a **real-world microservices deployment pattern** using AWS-managed services. Instead of running containers on EC2, it uses AWS ECS with Fargate, which removes server management overhead and improves scalability and security.
 
-## Microservices
-The system consists of two simple REST APIs:
-- **user-service** (port `3001`)
-- **product-service** (port `3002`)
+The project intentionally uses:
 
-Each service is independently built, containerized, and deployed while sharing common AWS infrastructure components.
+- Two independent services to simulate a real microservices setup
+- Shared infrastructure to reduce cost and operational complexity
+- Automation-first approach using Terraform and CI/CD pipelines
 
-## Key Technologies
-- AWS ECS (Fargate)
-- Terraform
-- Amazon ECR
-- Application Load Balancer
-- AWS CodeBuild & CodePipeline
-- EventBridge
+Who This Is For
+
+- Beginners learning AWS ECS, Fargate, and CI/CD
+- DevOps engineers designing production-grade container platforms
+- Interviewers reviewing cloud architecture and DevOps skills
+
+What This Project Is Not
+
+- Not a monolithic application
+- Not a Kubernetes-based setup
+- Not using public IP–based container access
+
+This design follows AWS-recommended patterns for containerized workloads.
 
 Use the pages in this Wiki to understand the architecture, networking, security, and deployment flow in detail.
