@@ -10,7 +10,7 @@
 
 ### 🌐 Architecture
 - [[Networking Architecture|Networking Architecture]]
-- [[Security Design|Security Design]]
+- [[Security Design|Security Design (Least Privilege Model)]]
 - [[Load Balancing & Routing|Load Balancing & Routing]]
 
 ---
